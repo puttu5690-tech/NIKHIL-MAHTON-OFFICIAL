@@ -1,0 +1,6 @@
+{
+  "name": "SHREE NARAYAN MEDICAL INSTITUTE AND HOSPITAL",
+  "description": "A secure, clinical-grade medical administration, outpatient department (OPD) registration, and digital medical records archive.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
